@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Online Quiz Application</title>
+
+    <!-- CSS File Linking -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- JavaScript File Linking -->
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="app-container">
+
+        <!-- Welcome Screen -->
+        <section id="welcome-screen" class="screen active">
+
+            <div class="welcome-icon">🧠</div>
+
+            <h1>Online Quiz</h1>
+
+            <p class="subtitle">
+                Test your knowledge and challenge yourself!
+            </p>
+
+            <div class="quiz-info">
+                <div class="info-box">
+                    <span>📝</span>
+                    <h3>10</h3>
+                    <p>Questions</p>
+                </div>
+
+                <div class="info-box">
+                    <span>🎯</span>
+                    <h3>4</h3>
+                    <p>Options</p>
+                </div>
+
+                <div class="info-box">
+                    <span>🏆</span>
+                    <h3>100</h3>
+                    <p>Max Score</p>
+                </div>
+            </div>
+
+            <button id="start-btn" class="primary-btn">
+                Start Quiz →
+            </button>
+
+            <p class="small-text">
+                Read carefully and select the correct answer.
+            </p>
+
+        </section>
+
+
+        <!-- Quiz Screen -->
+        <section id="quiz-screen" class="screen">
+
+            <div class="quiz-header">
+
+                <span id="question-counter">
+                    Question 1 of 10
+                </span>
+
+                <span id="score-display">
+                    Score: 0
+                </span>
+
+            </div>
+
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <div class="question-card">
+
+                <h2 id="question-text">
+                    Question will appear here
+                </h2>
+
+                <div id="options-container">
+                    <!-- Options will be added by JavaScript -->
+                </div>
+
+                <p id="feedback" class="feedback" aria-live="polite"></p>
+
+            </div>
+
+            <div class="navigation-buttons">
+
+                <button id="prev-btn" class="secondary-btn">
+                    ← Previous
+                </button>
+
+                <button id="next-btn" class="primary-btn" disabled>
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Result Screen -->
+        <section id="result-screen" class="screen">
+
+            <div class="result-icon">🏆</div>
+
+            <h1>Quiz Completed!</h1>
+
+            <p class="subtitle">
+                Great job! Here is your result.
+            </p>
+
+            <div class="result-card">
+
+                <p>Your Final Score</p>
+
+                <h2 id="final-score">0 / 10</h2>
+
+                <div class="percentage-box">
+                    <span id="percentage">0%</span>
+                </div>
+
+                <p id="result-message">
+                    Keep learning!
+                </p>
+
+            </div>
+
+            <button id="restart-btn" class="primary-btn">
+                ↻ Restart Quiz
+            </button>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
