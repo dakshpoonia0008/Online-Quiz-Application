@@ -27,3 +27,5 @@ How to Run
 Author
 
 Daksh
+## Branch Practice
+This section was added in the dark-mode branch.
